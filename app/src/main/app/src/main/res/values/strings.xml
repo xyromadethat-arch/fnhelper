@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">helper</string>
+    <string name="svc_desc">taps a configured screen point on a loop</string>
+</resources>
